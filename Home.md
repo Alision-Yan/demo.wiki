@@ -4,8 +4,7 @@
 # 英文摘要
 ### 
 &emsp;&emsp;Since the birth of the subject of artificial intelligence, the theory of technology has been developing and the field of application has been expanding. Applications mainly include driverless, smart payment, smart home and smart medical. The basic theoretical science of artificial intelligence includes computer science, logic, biology, psychology and philosophy. This paper discusses the development and application of artificial intelligence from its development history, research, application prospect and framework. 
-# 
-报告简介
+# 报告简介
 ### 
 &emsp;&emsp;本文首先从人工智能的发展历程开始介绍，接着介绍人工智能的研究热点以及相关领域的公司。最后从人工智能的发展历史、人工智能的研究以及人工智能的应用前景以及框架等4方面讨论人工智能的发展与应用。
 # 一、人工智能的发展历程

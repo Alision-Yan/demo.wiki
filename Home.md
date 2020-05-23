@@ -1,24 +1,24 @@
 # 中文摘要
 ### 
-人工智能学科自从诞生之后，技术理论不断发展，应用领域不断延伸。应用领域主要包括无人驾驶，智能支付，智慧家居和智慧医疗。人工智能的基础理论科学包括计算机科学、逻辑学、生物学、心理学及哲学等众多学科。从人工智能的发展历史、人工智能的研究以及人工智能的应用前景以及框架等4方面讨论人工智能的发展与应用。
+&ensp;&ensp;人工智能学科自从诞生之后，技术理论不断发展，应用领域不断延伸。应用领域主要包括无人驾驶，智能支付，智慧家居和智慧医疗。人工智能的基础理论科学包括计算机科学、逻辑学、生物学、心理学及哲学等众多学科。从人工智能的发展历史、人工智能的研究以及人工智能的应用前景以及框架等4方面讨论人工智能的发展与应用。
 # 英文摘要
 ### 
-Since the birth of the subject of artificial intelligence, the theory of technology has been developing and the field of application has been expanding. Applications mainly include driverless, smart payment, smart home and smart medical. The basic theoretical science of artificial intelligence includes computer science, logic, biology, psychology and philosophy. This paper discusses the development and application of artificial intelligence from its development history, research, application prospect and framework. 
+&ensp;&ensp;&ensp;&ensp;Since the birth of the subject of artificial intelligence, the theory of technology has been developing and the field of application has been expanding. Applications mainly include driverless, smart payment, smart home and smart medical. The basic theoretical science of artificial intelligence includes computer science, logic, biology, psychology and philosophy. This paper discusses the development and application of artificial intelligence from its development history, research, application prospect and framework. 
 # 
 报告简介
 ### 
-本文首先从人工智能的发展历程开始介绍，接着介绍人工智能的研究热点以及相关领域的公司。最后从人工智能的发展历史、人工智能的研究以及人工智能的应用前景以及框架等4方面讨论人工智能的发展与应用。
+&ensp;&ensp;&ensp;&ensp;本文首先从人工智能的发展历程开始介绍，接着介绍人工智能的研究热点以及相关领域的公司。最后从人工智能的发展历史、人工智能的研究以及人工智能的应用前景以及框架等4方面讨论人工智能的发展与应用。
 # 
 一、人工智能的发展历程
 ###
-&ensp;&ensp;起始期：1956年夏天，在达特茅斯大学召开的学术会议上，几位杰出的科学家共同研讨如何让机器模拟智能的相关问题，麦卡锡首yi'liao次提出了人工智能这一术语，从而诞生了人工智能这门新兴学科。         
-第一次黄金期：自从达特茅斯会议后，DENDAL化学质谱分析系统、MTCIN疾病诊断和治疗系统、Hearsay-11语言理解系统等专家系统的出现奠定了人工智能的实用性，在AI研究初期，麻省理工、卡内基梅隆、斯坦福等大学，都创立了人工智能实验室，并且他们获得政府机构提供的研发资金。70年代后期，费根鲍姆提出了知识工程的概念，专家系统迅速发展，其应用也产生了巨大效益。但是专家系统的获取知识困难等一系列问题逐渐出现，人工智能进入了第一次低谷。 
-第二次黄金期：1982年提出的Hopfield神经网络和BT训练算法，又掀起了人工智能的发展热潮，例如语音翻译、语音识别。但是，90年代后期，人们认为人工智能与我们的社会生活很远，所以，在2000年左右人工智能再次进入低谷。
-第三次黄金期：从2006年到现在是人工智能的快速发展期，最近三年更是发展迅猛。飞速发展的原因主要在于GPU的广泛普及，并行处理得以更快、更强大。另外一个原因就是存储容量方面无限拓展，数据可以大规模获得，例如地图、图片、文本、数据信息。
+&ensp;&ensp;&ensp;&ensp;起始期：1956年夏天，在达特茅斯大学召开的学术会议上，几位杰出的科学家共同研讨如何让机器模拟智能的相关问题，麦卡锡首yi'liao次提出了人工智能这一术语，从而诞生了人工智能这门新兴学科。         
+&ensp;&ensp;第一次黄金期：自从达特茅斯会议后，DENDAL化学质谱分析系统、MTCIN疾病诊断和治疗系统、Hearsay-11语言理解系统等专家系统的出现奠定了人工智能的实用性，在AI研究初期，麻省理工、卡内基梅隆、斯坦福等大学，都创立了人工智能实验室，并且他们获得政府机构提供的研发资金。70年代后期，费根鲍姆提出了知识工程的概念，专家系统迅速发展，其应用也产生了巨大效益。但是专家系统的获取知识困难等一系列问题逐渐出现，人工智能进入了第一次低谷。 
+&ensp;&ensp;第二次黄金期：1982年提出的Hopfield神经网络和BT训练算法，又掀起了人工智能的发展热潮，例如语音翻译、语音识别。但是，90年代后期，人们认为人工智能与我们的社会生活很远，所以，在2000年左右人工智能再次进入低谷。
+&ensp;&ensp;第三次黄金期：从2006年到现在是人工智能的快速发展期，最近三年更是发展迅猛。飞速发展的原因主要在于GPU的广泛普及，并行处理得以更快、更强大。另外一个原因就是存储容量方面无限拓展，数据可以大规模获得，例如地图、图片、文本、数据信息。
 # 
 二、人工智能领域的研究热点以及相关产品
 ## 
-2.1、语音识别。
+&emsp;&emsp;2.1、语音识别。
 ### 
 语音识别是一门交叉学科。语音识别是指通过识别及理解过程，使计算机可以将语音信号变换为等价文字信息或命令的技术[2]。人工智能的最终目的是让机器能够产生像人类一样的智能行为，并可以与机器进行语音交流，让机器能够听到，并且能够听明白，就是为机器加一双“耳朵”，因此，语音识别技术就是机器在经过语音识别和语音理解过程后，将语音信号转换成相应的文本或命令的一项技术。 
 特征提取技术、模型训练技术、模式匹配准则是语音识别技术的三个主要技术。近五年，语音识别技术取得迅猛进步，并且逐渐应用到日常生活中的很多领域。 

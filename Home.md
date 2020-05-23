@@ -198,16 +198,24 @@
 
 
 ### 
-&emsp;&emsp;参考文献：
+参考文献：
 ### 
 &emsp;&emsp;[1]Improving the performance of Hopfield Neural Network to segment pathological liver color images
+### 
 &emsp;&emsp;[2]林婧.关于人工智能的浅析[J].网络安全技术与应用
+### 
 &emsp;&emsp;[3]王秀景.语音识别技术研究与实现[D].青岛：山东科技大学.
+### 
 &emsp;&emsp;[4]王灿辉，张敏，马少平.自然语言处理在信息检索中的应用综述[J].中文信息学报.
+### 
 &emsp;&emsp;[5]Alpaydin E. Introduction to machine learning[M]. Cambridge.
+### 
 &emsp;&emsp;[6]孙志军，薛磊，许阳明，王正.深度学习研究综述[J].计算机应用研究
+### 
 &emsp;&emsp;[7]张军阳，王慧丽，郭阳，扈啸. 深度学习相关研究综述[J].计算机应用研究
+### 
 &emsp;&emsp;[8]MX-LSTM: mixing tracklets and vislets to jointly forecast trajectories and head poses
+### 
 &emsp;&emsp;[9]Interpretation of Deep CNN Based on Learning Feature Reconstruction With Feedback Weights
 
 

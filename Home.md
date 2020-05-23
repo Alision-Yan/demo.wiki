@@ -141,20 +141,32 @@
 ## 4.1层次介绍
 ### 
 &emsp;&emsp;近年来, 随着“人工智能”深入应用到社会各个行业, 通过将对应的人工智能技术比如人脸识别,车牌识别等应用到具体的行业信息化领域,包括新兴互联网企业(如电商企业、搜索引擎、社交网站、互联网广告服务提供商等)、金融企业(银行、保险、证券公司、互联网金融借贷公司等)、通信运营商(电信、移动、联通)等行业的企业。在国内外形成了独具特色的智能产业和智能经济。
+### 
 &emsp;&emsp;人工智能及其应用实战技术分成基础级、 进阶级、 高级实战三个层次,通过这三个阶段可以让企业或者个人深入系统地掌握人工智能技术的应用：
+### 
 &emsp;&emsp;1) 第一阶段:人工智能的基础知识,人工智能的问题解决思路, 人工智能的应用案例, 人工智能产业和人工智能产品的应用解决方案 。
+### 
 &emsp;&emsp;2) 第二阶段:人工智能中用到的机器学习方法和深度学习方法,包括有监督学习,无监督学习和半监督学习,以及决策树机器学习、朴素贝叶斯机器学习、神经网络机器学习、深度学习、巻积神经网络和 LSTM神经网络机器学习的算法模型的原理和应用实践操作, 每类算法模型在具体场景中的应用实践。
+### 
 &emsp;&emsp;3) 第三阶段:人工智能的系统平台工具以及技术平台的应用实战, 包括人工智能的代表性系统工具平台: TesorFlow深度学习平台, Keras深度学习库和 Python Al系统的应用实践。人工智能的技术平台应用,重点包括PythonKeras, TensorFlow, PyTorch,, Caffe等应用实战。
 ##4.2框架介绍 
 ### 
 &emsp;&emsp;1)PythonKeras
+### 
 &emsp;&emsp;Keras是TensorFlow官方的高层API。是一个高层神经网络API，并对TensorFlow等有较好的优化。Keras由纯Python编写而成并基Tensorflow、Theano以及CNTK后端，也就是Keras基于什么东西来做运算。为支持快速实验而生，能够快速的将你idea转换为结果
+### 
 &emsp;&emsp;①特点
+### 
 &emsp;&emsp;tensorflow.keras(tf.keras) module
+### 
 &emsp;&emsp;Part of core TensorFlow since v1.4
+### 
 &emsp;&emsp;Full Keras API
+### 
 &emsp;&emsp;针对TF更好的优化
+### 
 &emsp;&emsp;与TF特别功能更好的整合，Estimator API、Eager execution
+### 
 
 
 
